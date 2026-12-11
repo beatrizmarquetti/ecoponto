@@ -51,12 +51,12 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ### 1. Requisitos Funcionais (RF)
 
-* **RF01:** *(Descreva aqui o primeiro requisito funcional)*
-* **RF02:** *(Descreva aqui o segundo requisito funcional)*
+* **RF01:** O sistema deve permitir que o usuário registre o descarte, o ponto de coleta, o seu nome e o peso em kg.
+* **RF02:** O sistema deve exibir o total de resíduos arrecadados (kg) em cada ponto de coleta.
 
 ### 2. Regra de Negócio (RN)
 
-* **RN01:** *(Descreva aqui a regra de negócio implementada)*
+* **RN01:** Não é permitido registrar descartes em pontos de coleta inativos ("ativo" = "false").
 
 ### 3. Diagrama Entidade-Relacionamento (DER)
 

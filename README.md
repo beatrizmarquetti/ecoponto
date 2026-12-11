@@ -75,7 +75,5 @@ bigint id PK
 bigint ponto_coleta_id FK
 string cidadao_nome
 decimal peso_kg
-timestamp created_at
-timestamp updated_at
 }
 ```

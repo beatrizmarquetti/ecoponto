@@ -64,12 +64,18 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ```mermaid
 erDiagram
-    PONTO_COLETA {
-        int id PK
-        string nome
-        string bairro
-        string tipo_residuo
-        boolean ativo
-    }
-
+PontoColeta ||--o{ Descarte : recebe
+PontoColeta {
+bigint id PK
+string nome
+boolean ativo
+}
+Descarte {
+bigint id PK
+bigint ponto_coleta_id FK
+string cidadao_nome
+decimal peso_kg
+timestamp created_at
+timestamp updated_at
+}
 ```

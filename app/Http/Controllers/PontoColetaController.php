@@ -9,9 +9,9 @@ class PontoColetaController extends Controller
 {
     public function index()
     {
-        $pontos = PontoColeta::latest()->get();
+        $pontos = PontoColeta::withSum('descartes', 'peso_kg')->latest()->get();
         return view('pontos.index', compact('pontos'));
-    }
+    }   
 
     public function store(Request $request)
     {

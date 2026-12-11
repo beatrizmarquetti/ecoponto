@@ -38,6 +38,10 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ---
 
+##KANBAN
+
+Quadro no Trello - https://trello.com/b/hqBLDNTG/quadro-ecoponto
+
 ## Checklist de Entregas da Avaliação
 
 * [ ] Criar repositório a partir deste template e montar quadro Kanban no **GitHub Projects**.

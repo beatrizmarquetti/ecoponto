@@ -38,6 +38,10 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ---
 
+##KANBAN
+
+Quadro no Trello - https://trello.com/b/hqBLDNTG/quadro-ecoponto
+
 ## Checklist de Entregas da Avaliação
 
 * [ ] Criar repositório a partir deste template e montar quadro Kanban no **GitHub Projects**.
@@ -51,12 +55,12 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ### 1. Requisitos Funcionais (RF)
 
-* **RF01:** *(Descreva aqui o primeiro requisito funcional)*
-* **RF02:** *(Descreva aqui o segundo requisito funcional)*
+* **RF01:** O sistema deve permitir que o usuário registre o descarte, o ponto de coleta, o seu nome e o peso em kg.
+* **RF02:** O sistema deve exibir o total de resíduos arrecadados (kg) em cada ponto de coleta.
 
 ### 2. Regra de Negócio (RN)
 
-* **RN01:** *(Descreva aqui a regra de negócio implementada)*
+* **RN01:** Não é permitido registrar descartes em pontos de coleta inativos ("ativo" = "false").
 
 ### 3. Diagrama Entidade-Relacionamento (DER)
 
@@ -64,12 +68,16 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ```mermaid
 erDiagram
-    PONTO_COLETA {
-        int id PK
-        string nome
-        string bairro
-        string tipo_residuo
-        boolean ativo
-    }
-
+PontoColeta ||--o{ Descarte : recebe
+PontoColeta {
+bigint id PK
+string nome
+boolean ativo
+}
+Descarte {
+bigint id PK
+bigint ponto_coleta_id FK
+string cidadao_nome
+decimal peso_kg
+}
 ```
